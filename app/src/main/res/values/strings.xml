@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">AppFormulario</string>
+
+    <!-- Usuario -->
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_correo">Correo</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="genero">Género</string>
+    <string name="masculino">Masculino</string>
+    <string name="femenino">Femenino</string>
+    <string name="terminos">Acepto términos y condiciones</string>
+    <string name="registrar">Registrar</string>
+    <string name="ir_producto">Ir a Productos</string>
+
+    <!-- Producto -->
+    <string name="hint_nombre_producto">Nombre del producto</string>
+    <string name="hint_precio">Precio</string>
+    <string name="disponible">Disponible</string>
+    <string name="guardar">Guardar</string>
+
+    <!-- Categorías -->
+    <string-array name="categorias_array">
+        <item>Electrónica</item>
+        <item>Ropa</item>
+        <item>Hogar</item>
+        <item>Juguetes</item>
+        <item>Alimentos</item>
+    </string-array>
+</resources>
